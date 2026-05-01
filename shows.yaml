@@ -1,0 +1,76 @@
+# Shows to enter. Set enabled: false to skip without removing.
+# Optional per-show overrides:
+#   num_tickets: <int>
+#   url: <full URL>          (overrides the slug-based URL)
+#   window:
+#     opens: "HH:MM"
+#     closes: "HH:MM"
+#     days: [mon, tue, wed, thu, fri, sat, sun]
+#     timezone: "America/New_York"
+#
+# Slugs verified live against lottery.broadwaydirect.com on 2026-04-27.
+
+shows:
+  # --- Broadway Direct ---
+  - name: Wicked
+    provider: broadway_direct
+    slug: wicked
+    enabled: true
+
+  - name: The Lion King
+    provider: broadway_direct
+    slug: the-lion-king
+    enabled: true
+
+  - name: Aladdin
+    provider: broadway_direct
+    slug: aladdin
+    enabled: true
+
+  - name: MJ The Musical
+    provider: broadway_direct
+    slug: mj-ny
+    enabled: true
+
+  - name: SIX
+    provider: broadway_direct
+    slug: six-ny
+    enabled: true
+
+  - name: Death Becomes Her
+    provider: broadway_direct
+    slug: dbh-nyc
+    enabled: true
+
+  - name: Schmigadoon
+    provider: broadway_direct
+    slug: schmigadoon-ny
+    enabled: true
+
+  - name: Stranger Things The First Shadow
+    provider: broadway_direct
+    slug: st-nyc
+    enabled: true
+
+  - name: The Lost Boys
+    provider: broadway_direct
+    slug: lost-boys
+    enabled: true
+
+  # --- Lucky Seat (account-gated; log in once in the persistent profile) ---
+  - name: Moulin Rouge!
+    provider: lucky_seat
+    slug: moulinrouge!themusical-newyork
+    enabled: true
+
+  - name: The Book of Mormon
+    provider: lucky_seat
+    slug: thebookofmormon-newyork
+    enabled: true
+
+  # --- Hamilton: self-hosted lottery URL currently 404s; lottery moved elsewhere.
+  # Disabled until we identify the new home.
+  - name: Hamilton
+    provider: hamilton
+    url: https://hamiltonmusical.com/new-york/lottery/
+    enabled: false

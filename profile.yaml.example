@@ -1,0 +1,11 @@
+# Copy this file to profile.yaml and fill in your details.
+# profile.yaml is gitignored.
+
+first_name: Firstname
+last_name: Lastname
+email: you@example.com
+zip_code: "10001"
+birthdate: "1990-01-01"   # YYYY-MM-DD; only some providers ask for this
+country: "United States"
+phone: ""                 # optional, only used by Lucky Seat
+num_tickets: 2            # default ticket count; per-show override allowed

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+profile.yaml
+logs/
+state/
+browser-profile/
+.idea/
+.vscode/
+.claude/settings.local.json
+*.egg-info/
+dist/
+build/
